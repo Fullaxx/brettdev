@@ -5,6 +5,7 @@ set -e
 apt-get update
 
 apt-get install -y --no-install-recommends \
+7zip-rar \
 ansible \
 apt-transport-https \
 astyle \
@@ -109,7 +110,6 @@ nmon \
 nnn \
 openssh-client \
 p0f \
-p7zip-rar \
 pandoc \
 parallel \
 patch \
