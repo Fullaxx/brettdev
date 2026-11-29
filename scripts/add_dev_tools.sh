@@ -152,6 +152,7 @@ tree \
 tshark \
 tzdata \
 uftrace \
+unar \
 universal-ctags \
 unzip \
 uuid-dev \
