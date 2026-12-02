@@ -115,6 +115,7 @@ parallel \
 patch \
 pbzip2 \
 pigz \
+pinentry-gtk2 \
 pixz \
 plzip \
 psmisc \
