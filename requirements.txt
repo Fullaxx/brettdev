@@ -11,7 +11,7 @@ bcrypt
 beautifulsoup4
 
 #edgartools[ai]
-edgartools>=5.42.0
+edgartools<6
 
 # Random browser user-agent strings
 fake-useragent
