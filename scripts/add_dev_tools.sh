@@ -39,6 +39,7 @@ firefox \
 flatpak \
 galculator \
 gdb \
+gdu \
 geany \
 gedit \
 gftp \
