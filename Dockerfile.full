@@ -103,4 +103,4 @@ RUN /install/scripts/add_vscode_repo.sh
 
 # ------------------------------------------------------------------------------
 # (DISABLED) Install Eclipse
-# RUN ECLPKG="CPP" /app/scripts/install_eclipse.sh
+# RUN ECLIPSE_PACKAGE="CPP" /app/scripts/install_eclipse.sh
